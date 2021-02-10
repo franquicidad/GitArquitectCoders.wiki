@@ -1,0 +1,1 @@
+### Added data binding into the project and changed the font size of the text displayed on screen
